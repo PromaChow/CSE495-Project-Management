@@ -24,5 +24,5 @@ The board is looking at these growth moves:
 
 Your task:
 
-1. Name the growth strategy for each move (Market Penetration, Market Expansion, Product Development or Diversification). If it is Diversification, also name the type (Horizontal, Concentric, Vertical or Conglomerate).
+1. Name the growth strategy for each move namely Market Penetration, Market Expansion, Product Development or Diversification). If it is Diversification, also name the type such as Horizontal, Concentric, Vertical or Conglomerate.
 2. The company can afford only one move next year. Which one would you choose and why? Use the facts above as evidence.
